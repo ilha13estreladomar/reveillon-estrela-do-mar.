@@ -302,16 +302,16 @@ h2{font-size:clamp(30px,4.4vw,46px);text-align:center}
   <h2>Ingressos</h2>
   <div class="orn">★</div>
   <div class="ticket" style="margin-top:36px">
-    <span class="lote">1º lote</span>
+    <span class="lote">2º lote</span>
     <p class="pre">Valor por pessoa</p>
-    <p class="price"><small>R$</small><b>499</b><i>,00</i></p>
+    <p class="price"><small>R$</small><b>599</b><i>,00</i></p>
     <div class="kids">
       <div><small>Crianças até 8 anos</small><b>Não pagam</b></div>
       <div><small>Acima de 8 anos</small><b>Pagam meia</b></div>
     </div>
     <div class="when"><span>31 de dezembro</span><span>21:00 até 5:00</span></div>
     <div class="cafe"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 22h24v6a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z"/><path d="M34 25h3a4 4 0 0 1 0 8h-4M18 8c-2 3 2 5 0 8M25 8c-2 3 2 5 0 8"/></svg>Encerrando com um delicioso café da manhã</div>
-    <div class="ctas"><a class="btn js-whats" id="buy" href="#ingressos" target="_blank" rel="noopener">Comprar pelo WhatsApp</a></div>
+    <div class="ctas"><a class="btn js-whats" id="buy" href="#ingressos" target="_blank" rel="noopener">Falar com Júlio no WhatsApp</a></div>
   </div>
 </div></section>
 
@@ -334,8 +334,8 @@ h2{font-size:clamp(30px,4.4vw,46px);text-align:center}
 <script>
 {
   // Número do WhatsApp para vendas: só dígitos, com 55 + DDD. Ex.: "5521999999999"
-  const WHATS = "";
-  const msg = encodeURIComponent("Olá! Quero garantir meu ingresso para o Réveillon Estrela do Mar 2027.");
+  const WHATS = "5521965140859";
+  const msg = encodeURIComponent("Olá, Júlio! Quero garantir meu ingresso para o Réveillon Estrela do Mar 2027 na Ilha 13, no Recreio.");
   const link = WHATS ? `https://wa.me/${WHATS}?text=${msg}` : `https://wa.me/?text=${msg}`;
   document.getElementById('buy').href = link;
   if (WHATS) document.querySelectorAll('.js-whats').forEach(a => { a.href = link; a.target = "_blank"; a.rel = "noopener"; });
